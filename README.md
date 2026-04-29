@@ -2,7 +2,7 @@
 
 Simple deployment guide for running this banking portal on **two AWS EC2 Amazon Linux 2 servers** with **Amazon RDS MySQL**.
 
-<img src="bank.png" width="2000"/>
+<img src="bank.png" width="2500"/>
 
 ## Setup
 
